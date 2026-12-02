@@ -7,6 +7,10 @@
 
 #para ejecutar líneas uso ctrl + enter
 
+# Para crear el token
+
+create_github_token()
+
 # cargas librería
 
 library(usethis)
