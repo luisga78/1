@@ -7,6 +7,15 @@
 
 #para ejecutar líneas uso ctrl + enter
 
+# cargas librería
+
+library(usethis)
+
+# Crear repositorio remoto
+
+use_github()
+
+
 require(readxl) 
 
 # library(readxl)
